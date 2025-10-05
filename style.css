@@ -1,0 +1,77 @@
+ body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f5f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+
+  .card {
+    width: 380px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* Tabs */
+  .tabs {
+    display: flex;
+    background-color: #f7f7f7;
+    border-bottom: 1px solid #bcb8b8;
+  }
+
+  .tab {
+    flex: 1;
+    text-align: center;
+    padding: 12px 0;
+    font-weight: 500;
+    color: #333;
+    border-right: 1px solid #e0e0e0;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+  }
+
+  .tab:last-child {
+    border-right: none;
+  }
+
+  .tab.active {
+    background-color: #d1c8bf;
+    font-weight: 600;
+    color: #000;
+  }
+
+  /* Image */
+  .image-container {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .image-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: opacity 0.4s ease;
+  }
+
+  /* Price tag */
+  .price-tag {
+    position: absolute;
+    background-color: #fff;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border: 1px solid #000;
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  .price-tag strong {
+    font-weight: 600;
+  }
